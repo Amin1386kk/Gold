@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AGHIGH — کارت متالیک موبایل (Fixed Gold)</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  /* Mobile-first — تلاش برای نمایش یکسان رنگ طلایی روی همه‌ی موبایل‌ها */
+  :root{
+    /* رنگ طلایی ثابت (sRGB hex) */
+    --gold-hex: #b58b1a;
+    color-scheme: light;
+  }
+
+  html,body{
+    height:100%;
+    margin:0;
+    font-family:'Vazirmatn',Tahoma,Arial,sans-serif;
+    direction:rtl;
+    /* 1) پس‌زمینهٔ رنگی ثابت با hex (sRGB) */
+    background-color: var(--gold-hex) !important;
+    /* 2) به‌عنوان پشتیبان، یک تصویر SVG تک‌رنگ در پس‌زمینه قرار می‌دهیم تا مرورگر آن را رستر کند
+          و تا حد ممکن از تغییرات گاما/گرادیان GPU جلوگیری شود */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"><rect width="1" height="1" fill="%23b58b1a"/></svg>') !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    color: #fff3a3;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    transition: background 120ms linear;
+  }
+
+  /* جلوگیری از تغییر توسط مد تاریک سیستم */
+  @media (prefers-color-scheme: dark) {
+    html,body{
+      background-color: var(--gold-hex) !important;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"><rect width="1" height="1" fill="%23b58b1a"/></svg>') !important;
+      color-scheme: light !important;
+    }
+  }
+
+  /* کارت اصلی */
+  .card{
+    width:100%;
+    max-width:420px;
+    border-radius:18px;
+    position:relative;
+    overflow:hidden;
+    background: rgba(10,10,10,0.88);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.6);
+    padding:26px;
+    z-index:1;
+  }
+
+  .title{ font-family:'Playfair Display',serif; font-size:28px; margin:0 0 16px; text-align:center; color:#fff3a3; text-shadow:0 3px 12px rgba(0,0,0,0.6); }
+  .row{ display:flex; flex-direction:column; gap:14px; }
+  .box{ background: rgba(0,0,0,0.55); border-radius:12px; padding:12px 14px; border:1px solid rgba(255,220,150,0.08); box-shadow: inset 0 0 8px rgba(255,215,100,0.03); }
+  .label{ display:block; font-weight:600; font-size:13px; color: rgba(255,245,210,0.95); margin-bottom:6px; }
+  .value{ font-size:18px; font-weight:800; color: var(--gold-hex); }
+  .btn{ display:inline-block; width:100%; margin-top:10px; padding:10px 0; border-radius:10px; text-decoration:none; font-weight:700; text-align:center;
+        background: linear-gradient(90deg,#9a6f07,var(--gold-hex)); color:#000; border:1px solid rgba(255,230,150,0.18); box-shadow:0 6px 18px rgba(0,0,0,0.35), inset 0 2px 0 rgba(255,255,255,0.06); }
+  .insta-wrap{ text-align:center; margin-top:14px; }
+  .insta{ display:inline-block; padding:10px 20px; border-radius:12px; background: linear-gradient(90deg,#9a6f07,#fff3a3); color:#000; font-weight:700; text-decoration:none; box-shadow:0 8px 20px rgba(0,0,0,0.25); border:1px solid rgba(255,230,150,0.18); }
+  .note{ margin-top:12px; text-align:center; color:rgba(255,255,255,0.78); font-size:12px; line-height:1.5; }
+
+  /* دسکتاپ — پیام ساده */
+  @media (min-width:1024px){
+    .desktop-note{ position:fixed; top:20px; right:20px; background:rgba(0,0,0,0.6); color:#fff; padding:10px 12px; border-radius:10px; display:block; box-shadow:0 8px 20px rgba(0,0,0,0.45); }
+  }
+</style>
+</head>
+<body>
+  <div class="desktop-note" aria-hidden="false" style="display:none;">این صفحه برای موبایل بهینه شده — رنگ طلایی ثابت شده است.</div>
+
+  <div class="card" role="region" aria-label="کارت متالیک AGHIGH">
+    <div class="title">AGHIGH</div>
+    <div class="row" aria-live="polite">
+      <div class="box" aria-label="مخاطب ابوالفضل">
+        <span class="label">ابوالفضل قدیرزاده</span>
+        <div class="value">۰۹۱۳۳۵۹۴۱۰۱</div>
+        <a class="btn" href="data:text/vcard;base64,QkVHSU46VkNBUkQKVkVSU0lPTjozLjAKTjrZgtiv24zYsdiy2KfYr9mHO9in2KjZiNin2YTZgdi22YQ7OzsKRk462KfYqNmI2KfZhNmB2LbZhCDZgtiv24zYsdiy2KfYr9mHClRFTDtUWVBFPUNFTEw6Kzk4OTEzMzU5NDEwMQpFTkQ6VkNBUkQK" download="abolfazl_kadirezade.vcf">دانلود مخاطب</a>
+      </div>
+
+      <div class="box" aria-label="مخاطب مجتبی">
+        <span class="label">مجتبی جوشن زاده</span>
+        <div class="value">۰۹۱۳۱۵۹۹۳۹۷</div>
+        <a class="btn" href="data:text/vcard;base64,QkVHSU46VkNBUkQKVkVSU0lPTjozLjAKTjrYrNmI2LTZhiDYstin2K/ZhzvZhdis2KrYqNuMOzs7CkZOOtmF2KzYqtio24wg2KzZiNi02YYg2LLYp9iv2YcKVEVMO1RZUEU9Q0VMTDorOTg5MTMxNTk5Mzk3CkVORDpWQ0FSRAo=" download="mojtaba_joshenzade.vcf">دانلود مخاطب</a>
+      </div>
+    </div>
+
+    <div class="insta-wrap">
+      <a class="insta" href="https://www.instagram.com/aghighgold.co" target="_blank" rel="noopener">@aghighgold.co</a>
+    </div>
+
+    <div class="note">برای ذخیره شماره‌ها، روی «دانلود مخاطب» کلیک کنید — پس از دانلود فایل .vcf را باز کنید.</div>
+  </div>
+
+<script>
+// کوچک: نمایش پیام دسکتاپ اگر صفحه بزرگ است و همچنین لایه‌ای از توضیح در مورد هم‌رنگ‌سازی
+(function(){
+  if(window.innerWidth >= 1024){
+    var n = document.querySelector('.desktop-note');
+    if(n) n.style.display = 'block';
+  }
+  // وضوح: ما بهترین تلاش را کردیم؛ اما نکات مربوط به True Tone یا پروفایل رنگ صفحه را نمی‌توان از جاوااسکریپت غیرفعال کرد.
+  console.log('Fixed-gold page loaded — background set to #b58b1a');
+})();
+</script>
+</body>
+</html>
